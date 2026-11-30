@@ -263,6 +263,23 @@ content:
             </div>
           </div>
 
+      - layout: top-middle
+        title: De Salute Commentarius
+        description: | # this will include new lines to allow paragraphs
+          <div class="tool-card tool-card--desalute">
+            <img class="tool-card__logo" src="https://spikethedragon40k.github.io/De-Salute-Commentarius/logo.png" alt="De Salute Commentarius logo" width="48" height="48">
+            <div class="tool-card__body">
+              <span class="tool-card__name">De Salute Commentarius</span>
+              <span class="tool-card__tagline">A private health diary. One entry a week. Nothing leaves your phone.</span>
+              <p class="tool-card__desc">An offline Android diary for weekly fasting glucose, blood pressure, pulse and weight, with a reminder, PDF/CSV export and encrypted backup. No internet permission; the diary is a SQLCipher database whose key is guarded by the Android Keystore. In English and Italian. Version 1.3.0.</p>
+              <ul class="tool-card__tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Android</li><li>Privacy</li></ul>
+              <div class="tool-card__links">
+                <a href="https://spikethedragon40k.github.io/De-Salute-Commentarius/">website</a>
+                <a href="https://github.com/SpikeTheDragon40k/De-Salute-Commentarius">source</a>
+              </div>
+            </div>
+          </div>
+
   - title: A Little More About Me
     layout: text
     content: |

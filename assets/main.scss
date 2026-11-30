@@ -225,3 +225,22 @@ code { font-family: $mono; }
     &:hover { background: #8b1e1e; color: #f4f2ee; }
   }
 }
+
+// De Salute Commentarius accent variant (marble / terracotta / bronze, from the app's Roman palette)
+.tool-card--desalute {
+  background: #f7f4ee;
+  border-color: #e6e0d6;
+  border-left-color: #b5523b;
+  color: #2b2622;
+
+  .tool-card__logo { border-radius: 10px; }
+  .tool-card__name { color: #b5523b; font-family: 'Cinzel', Georgia, serif; }
+  .tool-card__tagline { color: #6b6259; }
+  .tool-card__desc { color: #2b2622; }
+  .tool-card__tags li { border-color: #ebddbe; color: #8c6a2f; }
+  .tool-card__links a {
+    border-color: #b5523b; color: #b5523b;
+    &::before { color: #8c6a2f; }
+    &:hover { background: #b5523b; color: #f7f4ee; }
+  }
+}
