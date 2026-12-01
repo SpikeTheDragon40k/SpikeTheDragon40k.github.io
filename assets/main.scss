@@ -206,41 +206,41 @@ code { font-family: $mono; }
   }
 }
 
-// DaybreakBuilder accent variant (parchment / D&D palette)
+// DaybreakBuilder accent variant (dark leather / crimson / parchment)
 .tool-card--daybreak {
-  background: #f4f2ee;
-  border-color: #ddd7cc;
-  border-left-color: #8b1e1e;
-  color: #1f1d1a;
+  background: #2a1d17;
+  border-color: #4a3428;
+  border-left-color: #b8312f;
+  color: #f4ead8;
   font-family: Georgia, serif;
 
   .tool-card__logo { border-radius: 10px; }
-  .tool-card__name { color: #8b1e1e; font-family: 'Cinzel', Georgia, serif; }
-  .tool-card__tagline { color: #6b665e; font-style: italic; }
-  .tool-card__desc { color: #1f1d1a; }
-  .tool-card__tags li { border-color: #ddd7cc; color: #8b1e1e; }
+  .tool-card__name { color: #e0574f; font-family: 'Cinzel', Georgia, serif; }
+  .tool-card__tagline { color: #c9b89a; font-style: italic; }
+  .tool-card__desc { color: #f4ead8; }
+  .tool-card__tags li { border-color: #6b4c3a; color: #e8c99a; }
   .tool-card__links a {
-    border-color: #8b1e1e; color: #8b1e1e;
-    &::before { color: #6b665e; }
-    &:hover { background: #8b1e1e; color: #f4f2ee; }
+    border-color: #e0574f; color: #e0574f;
+    &::before { color: #c9b89a; }
+    &:hover { background: #e0574f; color: #2a1d17; }
   }
 }
 
-// De Salute Commentarius accent variant (marble / terracotta / bronze, from the app's Roman palette)
+// De Salute Commentarius accent variant (imperial Tyrian purple / legion gold)
 .tool-card--desalute {
-  background: #f7f4ee;
-  border-color: #e6e0d6;
-  border-left-color: #b5523b;
-  color: #2b2622;
+  background: #3b1647;
+  border-color: #5a2a6b;
+  border-left-color: #d4a937;
+  color: #f3eaf5;
 
   .tool-card__logo { border-radius: 10px; }
-  .tool-card__name { color: #b5523b; font-family: 'Cinzel', Georgia, serif; }
-  .tool-card__tagline { color: #6b6259; }
-  .tool-card__desc { color: #2b2622; }
-  .tool-card__tags li { border-color: #ebddbe; color: #8c6a2f; }
+  .tool-card__name { color: #e8c15a; font-family: 'Cinzel', Georgia, serif; }
+  .tool-card__tagline { color: #d6c3dc; }
+  .tool-card__desc { color: #f3eaf5; }
+  .tool-card__tags li { border-color: #7a4a8a; color: #e8c15a; }
   .tool-card__links a {
-    border-color: #b5523b; color: #b5523b;
-    &::before { color: #8c6a2f; }
-    &:hover { background: #b5523b; color: #f7f4ee; }
+    border-color: #e8c15a; color: #e8c15a;
+    &::before { color: #d6c3dc; }
+    &:hover { background: #e8c15a; color: #3b1647; }
   }
 }
