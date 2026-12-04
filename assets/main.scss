@@ -244,3 +244,23 @@ code { font-family: $mono; }
     &:hover { background: #e8c15a; color: #3b1647; }
   }
 }
+
+// tldr-docker accent variant (the app's own dark GitHub-like palette)
+.tool-card--tldrdocker {
+  background: #0d1117;
+  border-color: #30363d;
+  border-left-color: #58a6ff;
+  color: #e6edf3;
+
+  .tool-card__name { color: #58a6ff; }
+  .tool-card__tagline { color: #9198a1; }
+  .tool-card__desc { color: #e6edf3; }
+  .tool-card__desc a { color: #7ee787; }
+  .tool-card__desc code { color: #7ee787; }
+  .tool-card__tags li { border-color: #30363d; color: #58a6ff; }
+  .tool-card__links a {
+    border-color: #58a6ff; color: #58a6ff;
+    &::before { color: #7ee787; }
+    &:hover { background: #58a6ff; color: #0d1117; }
+  }
+}
